@@ -10,7 +10,7 @@ output "DP-3" {
     position x=1080 y=0
     scale 1
     // If this comes up upside down, swap "270" for "90".
-    transform "270"
+    transform "90"
     // VRR only while a window with the variable-refresh-rate rule is
     // visible (see rules.kdl). Same idea as Hyprland's vrr = 2.
     variable-refresh-rate on-demand=true
