@@ -1,1 +1,27 @@
-//
+// rules.kdl: window rules. Later rules override earlier ones.
+
+// Sway gave every window 0.95 opacity. Niri has no per-state split like
+// Hyprland's 0.95/0.85, so it is a single value.
+window-rule {
+    opacity 0.95
+}
+
+// Video players stay solid
+window-rule {
+    match app-id=r#"^(mpv|vlc)"#
+    opacity 1.0
+}
+
+// Games: fullscreen on the games workspace (DP-4), VRR on
+window-rule {
+    match app-id=r#"^steam_app_\d+$"#
+    open-on-workspace "games"
+    open-fullscreen true
+    variable-refresh-rate true
+}
+
+// Noctalia panels float
+window-rule {
+    match app-id=r#"^dev\.noctalia\.Noctalia"#
+    open-floating true
+}

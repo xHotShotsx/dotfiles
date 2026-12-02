@@ -1,0 +1,56 @@
+// base.kdl: input, look, autostart
+
+prefer-no-csd
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+cursor {
+    xcursor-theme "Sweet-cursors"
+    xcursor-size 22
+}
+
+input {
+    keyboard {
+        xkb {
+            layout "gb,ara,ru,gr"
+            options "grp:alt_shift_toggle"
+        }
+    }
+
+    mouse {
+        accel-profile "flat"
+        accel-speed 0.0
+        scroll-method "on-button-down"
+        // 274 = BTN_MIDDLE. If niri validate rejects this, check the wiki's
+        // input page for the expected scroll-button format.
+        scroll-button 274
+    }
+
+    focus-follows-mouse
+}
+
+layout {
+    // 12 px between windows, like gaps_in 6 / gaps_out 12 did in Hyprland
+    gaps 12
+
+    focus-ring {
+        off
+    }
+
+    // Pink-to-cyan gradient from the Hyprland config
+    border {
+        on
+        width 2
+        active-gradient from="#ff007f" to="#00f0ff" angle=45
+        inactive-color "#595959aa"
+    }
+}
+
+// ---- autostart (replaces sway's exec) ----
+spawn-at-startup "nm-applet"
+spawn-at-startup "noctalia"
+spawn-at-startup "protonvpn" "connect"
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
+spawn-at-startup "wlsunset" "-t" "4000" "-T" "6500" "-S" "07:00" "-s" "22:00"

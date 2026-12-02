@@ -1,1 +1,93 @@
-//
+// binds.kdl: ported from the sway config.
+// "Mod" is Super on a real session (Alt when niri runs nested).
+
+binds {
+    // ---- core / window ----
+    Ctrl+Alt+T { spawn "foot"; }
+    Mod+Return { spawn "foot"; }
+    Alt+F4 { close-window; }
+    Mod+Shift+V { toggle-window-floating; }
+    Mod+Shift+E { quit; }
+    Ctrl+Alt+R { spawn "systemctl" "reboot"; }
+    Mod+F { fullscreen-window; }
+    // Closest thing to sway's `layout toggle split`
+    Mod+J { toggle-column-tabbed-display; }
+
+    Mod+F1 { spawn-sh "~/.config/niri/gamemode.sh"; }
+
+    // ---- focus ----
+    Mod+Left  { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up    { focus-window-up; }
+    Mod+Down  { focus-window-down; }
+
+    // ---- move ----
+    Mod+Shift+Left  { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+    Mod+Shift+Up    { move-window-up; }
+    Mod+Shift+Down  { move-window-down; }
+
+    // ---- columns (niri-specific, no sway equivalent) ----
+    Mod+Comma  { consume-window-into-column; }
+    Mod+Period { expel-window-from-column; }
+    Mod+R      { switch-preset-column-width; }
+    Mod+Tab    { toggle-overview; }
+
+    // ---- workspaces (index on the focused monitor) ----
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+    Mod+6 { focus-workspace 6; }
+    Mod+7 { focus-workspace 7; }
+    Mod+8 { focus-workspace 8; }
+    Mod+9 { focus-workspace 9; }
+
+    Mod+Shift+1 { move-column-to-workspace 1; }
+    Mod+Shift+2 { move-column-to-workspace 2; }
+    Mod+Shift+3 { move-column-to-workspace 3; }
+    Mod+Shift+4 { move-column-to-workspace 4; }
+    Mod+Shift+5 { move-column-to-workspace 5; }
+    Mod+Shift+6 { move-column-to-workspace 6; }
+    Mod+Shift+7 { move-column-to-workspace 7; }
+    Mod+Shift+8 { move-column-to-workspace 8; }
+    Mod+Shift+9 { move-column-to-workspace 9; }
+
+    // ---- keyboard layout ----
+    Mod+Space { switch-layout "next"; }
+
+    // ---- media ----
+    XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%+"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "5%-"; }
+    XF86AudioMute        allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
+    XF86MonBrightnessUp   allow-when-locked=true { spawn "brightnessctl" "set" "+5%"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "set" "5%-"; }
+
+    XF86AudioNext  allow-when-locked=true { spawn "playerctl" "next"; }
+    XF86AudioPause allow-when-locked=true { spawn "playerctl" "play-pause"; }
+    XF86AudioPlay  allow-when-locked=true { spawn "playerctl" "play-pause"; }
+    XF86AudioPrev  allow-when-locked=true { spawn "playerctl" "previous"; }
+
+    // ---- screenshots: niri's built-in actions replace grim/slurp/shot-window.sh ----
+    Mod+Shift+S { screenshot; }
+    Mod+F12     { screenshot-window; }
+
+    // ---- noctalia ----
+    Mod+Shift+B { spawn "noctalia" "msg" "bar-toggle"; }
+    Alt+Space   { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Mod+V       { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+
+    // ---- apps ----
+    Mod+L { spawn "hyprlock"; }
+    Mod+E { spawn "thunar"; }
+    Mod+I { spawn "systemsettings"; }
+    Mod+B { spawn "librewolf"; }
+    Mod+D { spawn "discord"; }
+    Mod+O { spawn "obsidian"; }
+    Mod+M { spawn "mpv"; }
+    Mod+S { spawn-sh "~/signal-desktop.AppImage"; }
+    Mod+Shift+G { spawn "librewolf" "-P" "google" "--no-remote"; }
+    Mod+T { spawn "Telegram"; }
+    Ctrl+Shift+Escape { spawn "plasma-systemmonitor"; }
+}

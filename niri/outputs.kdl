@@ -1,1 +1,36 @@
+// outputs.kdl: the part that differs per machine.
+// Positions are in logical pixels, same geometry as the sway config.
 //
+// IMPORTANT: niri wants the exact refresh rate. Run `niri msg outputs` and
+// copy the precise value for each mode (the ones below are from your sway
+// config and may need adjusting).
+
+output "DP-3" {
+    mode "2560x1440@239.970"
+    position x=1080 y=0
+    scale 1
+    // If this comes up upside down, swap "270" for "90".
+    transform "270"
+    // VRR only while a window with the variable-refresh-rate rule is
+    // visible (see rules.kdl). Same idea as Hyprland's vrr = 2.
+    variable-refresh-rate on-demand=true
+}
+
+output "DP-4" {
+    mode "3840x2160@240.017"
+    position x=2520 y=0
+    scale 1.5
+    // HDR / 10-bit: not ported. Check the wiki's output page for what
+    // 26.04 supports before adding anything here.
+}
+
+output "DP-2" {
+    mode "1920x1080@100.000"
+    position x=2520 y=1440
+    scale 1
+}
+
+// Games workspace pinned to DP-4 (replaces `workspace 5 output DP-4`)
+workspace "games" {
+    open-on-output "DP-4"
+}
