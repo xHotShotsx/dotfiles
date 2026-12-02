@@ -23,8 +23,13 @@ output DP-2 mode 1920x1080@100Hz position 2520 1440 scale 1
 
 workspace 5 output DP-4
 exec xrandr --output DP-4 --primary
+for_window [app_id="^gamescope$"] fullscreen enable
 for_window [class="^steam_app_"] fullscreen enable
 for_window [app_id="^steam_app_"] fullscreen enable
+for_window [app_id="^gamescope$"] opacity 1
+for_window [class="^steam_app_"] opacity 1
+for_window [app_id="^steam_app_"] opacity 1
+
 
 # ------------------------------------------------------------------- INPUT
 input type:keyboard {
