@@ -32,6 +32,7 @@ input {
 }
 
 layout {
+    default-column-width { proportion 1.0; }
     // 12 px between windows, like gaps_in 6 / gaps_out 12 did in Hyprland
     gaps 12
 

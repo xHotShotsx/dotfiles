@@ -3,6 +3,10 @@
 // Sway gave every window 0.95 opacity. Niri has no per-state split like
 // Hyprland's 0.95/0.85, so it is a single value.
 window-rule {
+    open-maximized true
+}
+
+window-rule {
     opacity 0.95
 }
 
