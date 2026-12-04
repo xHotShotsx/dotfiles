@@ -158,7 +158,7 @@ bindsym --locked XF86AudioPrev exec playerctl previous
 
 # -------------------------------------------------------------------- APPS
 # hyprshot is Hyprland-only; these need grim, slurp, wl-clipboard and jq.
-bindsym $mod+Shift+s exec grim -g "$(slurp)" - | wl-copy
+bindsym $mod+Shift+s exec wayfreeze --after-freeze-cmd 'grim -g "$(slurp)" - | wl-copy; killall wayfreeze'
 bindsym $mod+F12 exec ~/.config/sway/shot-window.sh
 
 bindsym Mod1+space exec $ipc panel-toggle launcher
