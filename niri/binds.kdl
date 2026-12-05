@@ -90,4 +90,5 @@ binds {
     Mod+Shift+G { spawn "librewolf" "-P" "google" "--no-remote"; }
     Mod+T { spawn "Telegram"; }
     Ctrl+Shift+Escape { spawn "plasma-systemmonitor"; }
+    Mod+Control+S { spawn "Downloads/./superstrike" }
 }
