@@ -17,7 +17,7 @@ output "DP-3" {
 }
 
 output "DP-4" {
-    mode "3840x2160@240.017"
+    mode "3840x2160@240.016"
     position x=2520 y=0
     scale 1.5
     // HDR / 10-bit: not ported. Check the wiki's output page for what
