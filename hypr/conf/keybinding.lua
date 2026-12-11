@@ -90,7 +90,7 @@ hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("hyprshot -m region --clipboard-onl
 hl.bind("ALT + SPACE", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
 hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"), { locked = true })
 hl.bind("SUPER + E", hl.dsp.exec_cmd("thunar"))
-hl.bind("SUPER + I", hl.dsp.exec_cmd("systemsettings"))
+hl.bind("SUPER + I", hl.dsp.exec_cmd("noctalia msg settings-toggle"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd("librewolf"))
 hl.bind("SUPER + D", hl.dsp.exec_cmd("discord"))
 hl.bind("SUPER + O", hl.dsp.exec_cmd("obsidian"))

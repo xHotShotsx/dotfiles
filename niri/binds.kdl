@@ -81,7 +81,7 @@ binds {
     // ---- apps ----
     Mod+L { spawn "hyprlock"; }
     Mod+E { spawn "thunar"; }
-    Mod+I { spawn "systemsettings"; }
+    Mod+I { spawn "noctalia msg settings-toggle"; }
     Mod+B { spawn "librewolf"; }
     Mod+D { spawn "discord"; }
     Mod+O { spawn "obsidian"; }

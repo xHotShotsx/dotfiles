@@ -165,7 +165,7 @@ bindsym $mod+F12 exec ~/.config/sway/shot-window.sh
 bindsym Mod1+space exec $ipc panel-toggle launcher
 bindsym --locked $mod+l exec hyprlock
 bindsym $mod+e exec thunar
-bindsym $mod+i exec systemsettings
+bindsym $mod+i exec noctalia msg settinga-toggle
 bindsym $mod+b exec librewolf
 bindsym $mod+d exec discord
 bindsym $mod+o exec obsidian
