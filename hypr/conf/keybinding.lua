@@ -29,6 +29,7 @@ hl.bind("SUPER + A", hl.dsp.exec_cmd("hyprctl hypr-autoscroll toggle"), {
 hl.bind("SUPER + V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"), {
   description = "Toggle Noctalia clipboard",
 })
+hl.bind("SUPER + W", hl.dsp.exec_cmd("noctalia msg panel-toggle tadomika_ari/w-engine:w-engine-panel"))
 
 -- 🎯 TARGETING YOUR PERFORMANCE GAMEMODE TOGGLE
 if toggle_gamemode then
