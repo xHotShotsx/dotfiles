@@ -163,7 +163,7 @@ bindsym $mod+Shift+s exec wayfreeze --after-freeze-cmd 'grim -g "$(slurp)" - | w
 bindsym $mod+F12 exec ~/.config/sway/shot-window.sh
 
 bindsym Mod1+space exec $ipc panel-toggle launcher
-bindsym --locked $mod+l exec hyprlock
+bindsym --locked $mod+l exec swaylock
 bindsym $mod+e exec thunar
 bindsym $mod+i exec noctalia msg settings-toggle
 bindsym $mod+b exec librewolf
@@ -174,7 +174,7 @@ bindsym $mod+s exec ~/signal-desktop.AppImage
 bindsym $mod+shift+g exec librewolf -P google --no-remote
 bindsym $mod+v exec noctalia msg panel-toggle clipboard
 bindsym Control+Shift+Escape exec plasma-systemmonitor
-bindsym $mod+T exec Telegram
+bindsym $mod+t exec Telegram
 bindsym $mod+Control+s exec Downloads/./superstrike
 bindsym $mod+w exec noctalia msg panel-toggle tadomika_ari/w-engine:w-engine-panel
 
