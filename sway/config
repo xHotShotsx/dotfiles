@@ -52,7 +52,7 @@ exec nm-applet
 exec noctalia
 exec protonvpn connect
 exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
-exec wlsunset -t 4000 -T 6500 -S 07:00 -s 22:00
+exec wlsunset -t 4000 -T 6500 -S 07:30 -s 22:30
 exec deepcool-digital-linux
 exec systemctl --user enable --now enable --now pwsp-daemon
 

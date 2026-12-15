@@ -1,0 +1,44 @@
+# Capture live screenshots of all outputs before locking
+screenshots
+
+# Clock & Date (replaces your Time and Date labels)
+clock
+timestr=%H:%M:%S
+datestr=%A, %-d %B %Y
+
+# Blur & Visual Effects (matches your background blur/contrast/brightness)
+effect-blur=10x3
+effect-vignette=0.3:0.3
+fade-in=0.3
+
+# Indicator / Input Field (matches your bottom-centered input-field)
+indicator
+indicator-radius=45
+indicator-thickness=3
+indicator-y-position=850
+
+# Fonts
+font=JetBrainsMono Nerd Font
+font-size=32
+
+# Colors (RRGGBBAA format)
+# Transparent outer ring, subtle white inner fill, light grey text
+ring-color=ffffff00
+inside-color=ffffff1a
+line-color=00000000
+separator-color=00000000
+text-color=c8c8c8ff
+key-hl-color=89b4faff
+bs-hl-color=f38ba8ff
+
+# Clearing / Verifying / Wrong states
+ring-clear-color=f9e2afff
+inside-clear-color=ffffff1a
+ring-ver-color=89b4faff
+inside-ver-color=ffffff1a
+ring-wrong-color=f38ba8ff
+inside-wrong-color=ffffff1a
+
+# Behavior
+ignore-empty-password
+show-failed-attempts
