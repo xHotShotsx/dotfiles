@@ -81,6 +81,8 @@ client.unfocused        #595959aa #595959aa  #ffffffff #595959aa #595959aa
 # per-window opacity, so every window gets 0.95.
 for_window [shell=".*"] opacity 0.95
 
+seat seat0 xcursor_theme Bibata-Modern-Ice 24
+
 # ------------------------------------------------------------ WINDOW RULES
 # Video players stay solid
 for_window [app_id="^(mpv|vlc)"] opacity 1
