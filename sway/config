@@ -197,3 +197,5 @@ exec_always autotiling
 # Imports WAYLAND_DISPLAY etc. into systemd so portals and the polkit
 # agent can start.
 include /etc/sway/config.d/*
+
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
