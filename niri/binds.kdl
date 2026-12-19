@@ -92,4 +92,5 @@ binds {
     Mod+T { spawn "Telegram"; }
     Ctrl+Shift+Escape { spawn "plasma-systemmonitor"; }
     Mod+Control+S { spawn "Downloads/./superstrike"; }
+    Mod+P { spawn "pwsp-gui" }
 }
