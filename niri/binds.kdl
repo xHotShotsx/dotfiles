@@ -93,4 +93,5 @@ binds {
     Ctrl+Shift+Escape { spawn "plasma-systemmonitor"; }
     Mod+Control+S { spawn "Downloads/./superstrike"; }
     Mod+P { spawn "pwsp-gui" }
+    Mod+Q { spawn "qpwgraph" }
 }

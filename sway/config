@@ -180,6 +180,7 @@ bindsym $mod+t exec Telegram
 bindsym $mod+Control+s exec Downloads/./superstrike
 bindsym $mod+w exec noctalia msg panel-toggle tadomika_ari/w-engine:w-engine-panel
 bindsym $mod+p exec pwsp-gui
+bindsym $mod+q exec qpwgraph
 
 # ---------------------------------------------- NOT IN THE HYPRLAND CONFIG
 # Added because sway is hard to use without them. Delete if unwanted.
